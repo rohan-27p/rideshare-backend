@@ -1,0 +1,42 @@
+# Compiled class files
+*.class
+target/
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+logs/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files - DO NOT COMMIT
+.env
+set-env.ps1
+src/main/resources/application.properties
+application-local.properties
+application-dev.properties
+application-prod.properties
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Build files
+build/
+dist/
+out/

@@ -1,0 +1,15 @@
+# Server Configuration
+server.port=8081
+
+# MongoDB Configuration
+# Replace with your actual MongoDB URI
+spring.data.mongodb.uri=REPLACE_WITH_YOUR_MONGODB_URI
+
+# JWT Configuration
+# Replace with your actual JWT secret (minimum 256 bits)
+jwt.secret=REPLACE_WITH_YOUR_JWT_SECRET
+jwt.expiration=86400000
+
+# Logging
+logging.level.org.springframework.security=DEBUG
+logging.level.org.example.rideshare=DEBUG
